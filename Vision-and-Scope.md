@@ -8,32 +8,6 @@ The polls or surveys provide input for making decisions,
 planning events, learning others' preferences, and feedback
 such an evaluation form for an event.
 
-The most common poll or survey questions are multiple choice, 
-where the respondent selects a choice from a list of choices.
-Other common formats are ratings such as 1 to 5, and short answer items.
-
-There are existing applications for this on the Internet,
-such as Google Forms and SurveyMonkey, but they
-have limitations or unwanted features. 
-
-Google Forms provides many different poll formats, such as multiple choice,
-check box, linear scale (1-5), short answer, date selection, and choice grids.
-Some limitations are that it cannot set opening and closing date/times for poll questions,
-the poll creator must carefully set options to ensure that each user can submit only 1 response
-and be able to edit a prior response, and no way to restrict who
-can submit an answer. 
-G-Suite customers can restrict responses to their organization,
-but no finer granularity.
-
-
-SurveyMonkey has even poll question types similar to Google Forms and better formatting,
-but it is a commercial product with limits on free forms, 
-including limit on the number of survey items and number of responses.
-The survey creator can limit the total number of responses,
-IP addresses of allow respondents, or create a password (one password
-used by everyone) to limit respondents, but no way to limit based
-on domain or individual identity. 
-
 ### Stakeholders and Their Interests
 
 | Stakeholder | Goal or Needs                                     |
@@ -75,9 +49,28 @@ Two such products are:
 
 * Survey Monkey - has several types of survey items and limit poll dates, but free version has many limitations.
 
+### But there are some limitations.
+
+Google Forms provides many different poll formats, such as multiple choice,
+check box, linear scale (1-5), short answer, date selection, and choice grids.
+Some limitations are that it cannot set opening and closing date/times for poll questions,
+the poll creator must carefully set options to ensure that each user can submit only 1 response
+and be able to edit a prior response, and no way to restrict who
+can submit an answer. 
+G-Suite customers can restrict responses to their organization,
+but no finer granularity.
+
+SurveyMonkey has even poll question types similar to Google Forms and better formatting,
+but it is a commercial product with limits on free forms, 
+including limit on the number of survey items and number of responses.
+The survey creator can limit the total number of responses,
+IP addresses of allow respondents, or create a password (one password
+used by everyone) to limit respondents, but no way to limit based
+on domain or individual identity. 
+
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondant chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
 4. No responses or change to a response are allowed after a poll's end date.
@@ -100,8 +93,3 @@ These features will not be in the initial release, but may be added to future re
 2. User interface for adding "users" with username and password. The framework provides two mechanisms for this:
    - admin interface to add users and passwords
    - a data import function that can import user data from a JSON or CSV file
-
-
-## References
-
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
