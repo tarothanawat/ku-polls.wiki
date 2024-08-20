@@ -5,4 +5,4 @@
 
 
 # Iteration Plans
-* Iteration 1(../../wiki/Iteration%201%20Plan)
+* Iteration 1(../../wiki/Iteration%20 1%20Plan)
