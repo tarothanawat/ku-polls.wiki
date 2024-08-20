@@ -1,10 +1,4 @@
-> This is an example Vision & Scope for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Vision and Scope
-
-Author:  James Brucker    
-Revised: 17-8-2024
 
 ## Background
 
@@ -12,10 +6,10 @@ KU staff and students often want to conduct polls or surveys
 within KU, or within an organization or group at KU.
 The polls or surveys provide input for making decisions,
 planning events, learning others' preferences, and feedback
-such an evalution form for an event.
+such an evaluation form for an event.
 
 The most common poll or survey questions are multiple choice, 
-where the respondant selects a choice from a list of choices.
+where the respondent selects a choice from a list of choices.
 Other common formats are ratings such as 1 to 5, and short answer items.
 
 There are existing applications for this on the Internet,
@@ -36,8 +30,8 @@ SurveyMonkey has even poll question types similar to Google Forms and better for
 but it is a commercial product with limits on free forms, 
 including limit on the number of survey items and number of responses.
 The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
+IP addresses of allow respondents, or create a password (one password
+used by everyone) to limit respondents, but no way to limit based
 on domain or individual identity. 
 
 ### Stakeholders and Their Interests
@@ -46,7 +40,7 @@ on domain or individual identity.
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondant | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
