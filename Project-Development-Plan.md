@@ -1,10 +1,4 @@
-> This is an example Project Plan for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Project Plan 
-
-Author:  Fatalai Jon    
-Revised: 18 Aug 2024
 
 ## Statement of Work
 
