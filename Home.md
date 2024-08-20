@@ -1,5 +1,5 @@
 # Project documents
-* [Vision Statement](../../wiki/Vision%20Statement)
+* [Vision and Scope](../../wiki/Vision%20and%20Scope)
 * [Requirements](../../wiki/Requirements)
 * [Development Plan](../../wiki/Project%20Development%20Plan)
 
