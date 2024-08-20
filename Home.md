@@ -1,7 +1,7 @@
 # Project documents
 * [Vision and Scope](https://github.com/tarothanawat/ku-polls/wiki/Vision-and-Scope)
 * [Requirements](../../wiki/Requirements)
-* [Development Plan](../../wiki/Project%20Development%20Plan)
+* [Project Plan](https://github.com/tarothanawat/ku-polls/wiki/Project-Plan)
 
 
 # Iteration Plans
