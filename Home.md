@@ -5,4 +5,4 @@
 
 
 # Iteration Plans
-* [Iteration 1 Plan](../../wiki/Iteration%201%20Plan)
+* [Iteration 1 Plan](https://github.com/tarothanawat/ku-polls/wiki/Iteration-1-Plan)
