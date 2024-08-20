@@ -1,6 +1,6 @@
 # Project documents
 * [Vision and Scope](https://github.com/tarothanawat/ku-polls/wiki/Vision-and-Scope)
-* [Requirements](../../wiki/Requirements)
+* [Requirements](https://github.com/tarothanawat/ku-polls/wiki/Requirements)
 * [Project Plan](https://github.com/tarothanawat/ku-polls/wiki/Project-Plan)
 
 
