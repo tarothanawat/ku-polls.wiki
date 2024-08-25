@@ -1,11 +1,19 @@
-The features to implement in this iteration are:
+# Goal of this iteration.
+An interactable poll voting web app that allows user to vote a choice from a list of responses. The result of votes are save even when the web is restarted.
 
-Display a list of poll questions with multiple choices.
-Visiter can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.
-Visitor can see total votes for each choice in a poll.
-Each poll has a publication date (start date) & is visible only on or after this date.
-Poll questions and choices can be added or changed using the admin interface.
-Features not implemented in this iteration:
+# Features
+1. Display a list of poll questions with multiple choices.
+2. Visitor can select a poll question and select (“vote”) for a choice. His vote is added to the total for that choice.
+3. Visitor can see total votes for each choice in a poll.
+4. Each poll has a publication date (start date) & is visible only on or after this date.
+5. Poll questions and choices can be added or changed using the admin interface.
+6. Polls data are saved in a database.
 
-we will not implement any authentication and, as a result, will not track who has replied to each poll question.
-a user cannot change a previously submitted poll choice, although he can submit another choice (“vote”)
+# Milestone
+1. The web displays a poll voting app.
+2. The amount of votes are correctly displayed and saved in the database.
+
+# Link to tasks
+[Iteration 1 tasks](https://github.com/users/tarothanawat/projects/2/views/1)
+
+
