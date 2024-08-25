@@ -13,6 +13,11 @@ An interactable poll voting web app that allows user to vote a choice from a lis
 1. The web displays a poll voting app.
 2. The amount of votes are correctly displayed and saved in the database.
 
+# Acceptance Criteria
+1. Users can select which polls they want respond to.
+2. Has an admin page that can be used to edit polls.
+3. The polls vote counts are correct and is saved into the database when submitted.
+
 # Link to tasks
 [Iteration 1 tasks](https://github.com/users/tarothanawat/projects/2/views/1)
 
