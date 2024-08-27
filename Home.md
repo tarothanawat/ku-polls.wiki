@@ -6,3 +6,4 @@
 
 # Iteration Plans
 * [Iteration 1 Plan](https://github.com/tarothanawat/ku-polls/wiki/Iteration-1-Plan)
+* [Iteration 2 Plan](https://github.com/tarothanawat/ku-polls/wiki/Iteration-2-Plan)
