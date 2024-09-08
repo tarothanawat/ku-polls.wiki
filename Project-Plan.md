@@ -67,6 +67,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
 |           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
 |     3     | Add authentication in order to vote. A visitor must authenticate ("log in") to submit a choice. |
+|           | Add logging
 |           | An authenticated user can view and change his/her previous "vote". |
 |           | Unauthenticated visitors can view polls and results, but cannot vote. |
 |     4     | Create data fixtures to initialize users and polls data.|
@@ -86,6 +87,7 @@ Each iteration starts on Monday and ends on Sunday.
 |           | A visitor can view poll results without voting. |
 |           | Sensitive configuration parameters and secret can be modified without changing the source code. |
 |     3     | Revised domain class model that includes User and Votes owned by a User is recorded on the wiki. |
+|           | Added logging
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
 |     4     | Application runs on platforms meeting the software requrements. |
