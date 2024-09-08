@@ -19,6 +19,6 @@ An interactable poll voting web app that allows user to vote a choice from a lis
 3. The polls vote counts are correct and is saved into the database when submitted.
 
 # Link to tasks
-[Iteration 1 tasks](https://github.com/users/tarothanawat/projects/2/views/1)
+[Iteration 1 tasks](https://github.com/users/tarothanawat/projects/3/views/1)
 
 
