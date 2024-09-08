@@ -16,6 +16,6 @@ To enhance the user experience by updating UI, question model, link redirection 
 1. The polls app works correctly after several edits (pass all the tests).
 
 # Link to tasks
-[Iteration 2 tasks](https://github.com/users/tarothanawat/projects/2/views/2?filterQuery=iteration%3A%22Iteration+2%22)
+[Iteration 2 tasks](https://github.com/users/tarothanawat/projects/3/views/2)
 
 
