@@ -25,5 +25,5 @@ In this iteration we want to add user authentication and other features related 
 4. Passed all test cases.
 
 # Link to tasks
-[Iteration 3 tasks](https://github.com/users/tarothanawat/projects/3/views/4?filterQuery=iteration%3Aiteration3)
+[Iteration 3 tasks](https://github.com/users/tarothanawat/projects/3/views/4)
 
