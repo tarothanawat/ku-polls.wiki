@@ -90,5 +90,5 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Added logging
 |           | Username-password authentication works. |
 |           | Users are required to authenticate in order to vote. |
-|     4     | Application runs on platforms meeting the software requrements. |
+|     4     | Application runs on platforms meeting the software requirements. |
 |           | Installation includes data to easily create initial user credentials and poll questions. |
