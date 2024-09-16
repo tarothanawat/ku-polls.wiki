@@ -1,5 +1,7 @@
 # KU Polls Vision and Scope
 
+Author: Thanawat Tantijaroensin
+
 ## Background
 
 KU staff and students often want to conduct polls or surveys
@@ -76,7 +78,7 @@ on domain or individual identity.
 4. No responses or change to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
 6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
-7. Voting may be restricted to people with a KU login.
+7. Voting will require users to login.
 8. The application will be portable with a simple installation procedure.
 
 ## Optional Features For Staged Release
