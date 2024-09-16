@@ -6,3 +6,4 @@
 5. Polls may have expiration date, users aren't allowed to vote after the poll ended.
 6. The app should be accessible ex. user get redirected to /polls upon visiting the page.
 7. Interface should be user-friendly.
+8. Has logging feature that log important events.
