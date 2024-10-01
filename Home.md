@@ -2,6 +2,7 @@
 * [Vision and Scope](https://github.com/tarothanawat/ku-polls/wiki/Vision-and-Scope)
 * [Requirements](https://github.com/tarothanawat/ku-polls/wiki/Requirements)
 * [Project Plan](https://github.com/tarothanawat/ku-polls/wiki/Project-Plan)
+* [[Domain Model]]
 
 
 # Iteration Plans
